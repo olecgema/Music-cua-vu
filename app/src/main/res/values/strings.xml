@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Music App</string>
+
+    <!-- Thêm 3 dòng này để tránh lỗi -->
+    <string name="cover_image">Ảnh bìa bài hát</string>
+    <string name="play_button">Nút phát nhạc</string>
+    <string name="pause_button">Nút tạm dừng</string>
+</resources>
